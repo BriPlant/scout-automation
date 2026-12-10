@@ -1,0 +1,14 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python/Node artifacts (if used by skill tooling)
+__pycache__/
+*.pyc
+node_modules/
+
+# Local env values
+config/*.env
+!config/*.example.env
